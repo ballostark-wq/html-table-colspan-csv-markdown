@@ -1,0 +1,30 @@
+{
+  "name": "html-table-colspan-csv-markdown",
+  "version": "1.0.0",
+  "description": "100% offline, zero-dependency MIT CLI & library (Python 3 + Node.js) to reconstruct 2D matrices from nested rowspan/colspan HTML tables & ARIA grids into UTF-8 BOM Excel CSV, TSV, GFM Markdown, and JSON.",
+  "type": "module",
+  "bin": {
+    "html-table-convert": "./bin/html-table-convert.mjs"
+  },
+  "scripts": {
+    "test": "node bin/html-table-convert.mjs --selftest"
+  },
+  "keywords": [
+    "html-table",
+    "rowspan",
+    "colspan",
+    "csv-converter",
+    "markdown-table",
+    "gfm-markdown",
+    "utf8-bom",
+    "aria-grid",
+    "excel-csv",
+    "zero-dependencies"
+  ],
+  "homepage": "https://cleantable-pro.pages.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ballostark-wq/html-table-colspan-csv-markdown.git"
+  },
+  "license": "MIT"
+}
