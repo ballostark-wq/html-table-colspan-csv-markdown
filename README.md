@@ -9,6 +9,23 @@ Deterministic 2D coordinate matrix parser that converts complex HTML `<table>` m
 
 ---
 
+
+## Instant Zero-Install Execution (`npx` · `uvx` · `pip` — Zero Dependencies)
+
+Run directly from GitHub without cloning or installing any third-party packages:
+
+```bash
+# Node.js 18+ (Zero-install one-liner via npx)
+npx --yes github:ballostark-wq/html-table-colspan-csv-markdown --selftest
+
+# Python 3.9+ (Install CLI globally via pipx / uv / pip directly from Git)
+pip install git+https://github.com/ballostark-wq/html-table-colspan-csv-markdown.git
+html-table-convert --selftest
+```
+
+> **Need a Zero-Install Browser GUI, Chrome Extension, or Hosted REST API for Non-CLI Teammates?**
+> Companion Pro Edition: **[https://cleantable-pro.pages.dev](https://cleantable-pro.pages.dev)** — *Official MV3 Chrome Extension (1-Click Live Logged-In ERP/Intranet Table Extraction) + Bulk Web Studio ($12 Lifetime)*. (This CLI repository itself remains 100% free, offline, and MIT-licensed forever.)
+
 ## 3-Second Quickstart (No Setup, No Key)
 
 ```bash
