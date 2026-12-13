@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cleantable-colspan-mcp": {
+      "type": "http",
+      "url": "https://cleantable-pro.pages.dev/mcp"
+    }
+  }
+}

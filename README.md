@@ -99,6 +99,19 @@ If you need **1-click visual DOM table picking directly inside live authenticate
 - **Official Chrome Web Store Extension (`MV3 activeTab` only)**: [CleanTable Pro — Table to Excel CSV & Notion Markdown (Merged)](https://chromewebstore.google.com/detail/cleantable-pro-table-to-c/pnlnbomogjpbdnmbejikleglnnciijjo)
 - **Zero-Install Browser Playground**: [https://cleantable-pro.pages.dev](https://cleantable-pro.pages.dev) (Free local preview & small-table export; optional $12 one-time Lifetime Pro license for unlimited bulk browser exports).
 
+---
+
+## Remote MCP Server (Streamable HTTP · Claude Code / Cursor / Official MCP Registry)
+
+Registry ID: **`io.github.ballostark-wq/cleantable-colspan-mcp`** (`https://cleantable-pro.pages.dev/mcp`)
+
+Connect any MCP client directly over stateless Streamable HTTP (`zero-bytes-stateless`, free up to 15 reconstructed rows per table with no API key):
+
+```bash
+# Claude Code 1-line remote MCP setup
+claude mcp add --transport http cleantable-colspan-mcp https://cleantable-pro.pages.dev/mcp
+```
+
 ## License
 
 MIT © BalloStark Labs

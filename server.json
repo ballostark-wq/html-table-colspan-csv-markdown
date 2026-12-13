@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.ballostark-wq/cleantable-colspan-mcp",
+  "title": "CleanTable Merged HTML Colspan/Rowspan to CSV & Markdown",
+  "description": "Reconstruct merged colspan/rowspan HTML tables & ARIA grids into UTF-8 BOM CSV, Markdown & JSON.",
+  "version": "1.2.0",
+  "websiteUrl": "https://cleantable-pro.pages.dev",
+  "icons": [
+    {
+      "src": "https://cleantable-pro.pages.dev/assets/logo128.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "128x128"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ballostark-wq/html-table-colspan-csv-markdown",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cleantable-pro.pages.dev/mcp"
+    }
+  ]
+}

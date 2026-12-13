@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "html-table-colspan-csv-markdown"
-version = "1.1.0"
+version = "1.2.0"
 description = "Deterministic 2D matrix HTML table & ARIA grid parser reconstructing nested rowspan/colspan into Excel UTF-8 BOM CSV, TSV, GFM Markdown & JSON."
 readme = "README.md"
 requires-python = ">=3.9"
