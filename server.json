@@ -3,7 +3,7 @@
   "name": "io.github.ballostark-wq/cleantable-colspan-mcp",
   "title": "CleanTable Merged HTML Colspan/Rowspan to CSV & Markdown",
   "description": "Reconstruct merged colspan/rowspan HTML tables & ARIA grids into UTF-8 BOM CSV, Markdown & JSON.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "websiteUrl": "https://cleantable-pro.pages.dev",
   "icons": [
     {
@@ -23,5 +23,27 @@
       "type": "streamable-http",
       "url": "https://cleantable-pro.pages.dev/mcp"
     }
-  ]
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "tagline": "Deterministically flatten nested rowspan/colspan HTML tables and ARIA grids into Excel UTF-8 BOM CSV, GFM Markdown, and JSON with zero data retention.",
+      "coreDescription": "CleanTable MCP reconstructs complex financial, SEC EDGAR 10-K, and ERP HTML tables containing multi-row headers and nested rowspan/colspan spans into aligned 2D matrices. Runs statelessly on Cloudflare Edge (readOnlyHint=true, destructiveHint=false, 0 bytes stored). Free keyless conversion up to 15 rows per table; $12 one-time Lifetime Pro (CTPRO-...) unlocks unlimited rows across Web Studio, Chrome Extension, and Remote MCP.",
+      "keywords": [
+        "html-table",
+        "colspan",
+        "rowspan",
+        "table-to-csv",
+        "markdown",
+        "excel",
+        "utf8-bom",
+        "aria-grid",
+        "stateless",
+        "mcp"
+      ],
+      "examplePrompts": [
+        "Convert this merged rowspan/colspan HTML financial table into aligned GitHub-Flavored Markdown and normalized CSV.",
+        "Flatten this multi-row thead ERP HTML table into 'Parent > Child' single-row headers and clean accounting numbers."
+      ]
+    }
+  }
 }

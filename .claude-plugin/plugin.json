@@ -1,7 +1,7 @@
 {
   "name": "cleantable-colspan-mcp",
   "displayName": "CleanTable Merged HTML Colspan/Rowspan to CSV & Markdown",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Reconstruct merged colspan/rowspan HTML tables & ARIA grids into UTF-8 BOM CSV, Markdown & JSON.",
   "author": {
     "name": "Seok Hoon Hong (BalloStark)",
